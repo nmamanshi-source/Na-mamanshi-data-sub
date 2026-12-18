@@ -1,0 +1,6 @@
+{
+  "name": "Namamanshi Data",
+  "description": "Mobile data subscription manager for comparing carrier plans, managing saved numbers, tracking data allocations, and logging subscription history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

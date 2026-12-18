@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">Namamanshi Data</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_plans">Plans</string>
+    <string name="nav_numbers">Numbers</string>
+    <string name="nav_history">History</string>
+
+    <!-- Home Screen -->
+    <string name="home_brand_title">Namamanshi Data</string>
+    <string name="home_brand_subtitle">Smart Mobile Data Subscriptions</string>
+    <string name="home_data_credit_label">Prepaid Data Allowance</string>
+    <string name="home_top_up_credit">Add Credit</string>
+    <string name="home_new_sub">New Data Sub</string>
+    <string name="home_active_pool_label">Active Data Pool</string>
+    <string name="home_active_plans_count">%d active</string>
+    <string name="home_monthly_spend_label">This Month</string>
+    <string name="home_carriers_section">Select Network</string>
+    <string name="home_active_subs_section">Active Subscriptions</string>
+    <string name="home_saved_numbers_section">Quick-Sub Numbers</string>
+    <string name="home_view_all">View all</string>
+    <string name="home_empty_subs_title">No active data subscriptions</string>
+    <string name="home_empty_subs_body">Choose a carrier or browse data bundles to activate and track your mobile data plans.</string>
+    <string name="home_browse_plans_cta">Browse Data Plans</string>
+    <string name="home_empty_numbers_hint">Save your phone, MiFi, or family numbers for 1-tap data subscriptions.</string>
+    <string name="home_add_number_cta">Save a Number</string>
+
+    <!-- Plans Screen -->
+    <string name="plans_title">Data Bundles</string>
+    <string name="plans_search_placeholder">Search GB, SME, Corporate, or price…</string>
+    <string name="plans_filter_all">All</string>
+    <string name="plans_subscribe_cta">Subscribe</string>
+    <string name="plans_popular_badge">Popular</string>
+    <string name="plans_empty_title">No matching data plans</string>
+    <string name="plans_empty_body">Try clearing your search or switching carrier and category filters.</string>
+    <string name="plans_add_custom_cta">Custom Plan</string>
+
+    <!-- Subscribe Bottom Sheet -->
+    <string name="sheet_subscribe_title">Confirm Data Subscription</string>
+    <string name="sheet_recipient_phone_label">Recipient Phone Number</string>
+    <string name="sheet_recipient_phone_hint">e.g. 0803 123 4567</string>
+    <string name="sheet_recipient_label_input">Line Label (optional)</string>
+    <string name="sheet_recipient_label_hint">e.g. My SIM, Home MiFi</string>
+    <string name="sheet_pick_saved_number">Saved Numbers</string>
+    <string name="sheet_save_beneficiary_toggle">Save to Quick-Sub Numbers</string>
+    <string name="sheet_auto_renew_toggle">Enable Auto-Renew Reminder</string>
+    <string name="sheet_deduct_credit_toggle">Deduct from Prepaid Allowance</string>
+    <string name="sheet_insufficient_credit">Allowance is lower than plan price. You can still log or dial USSD.</string>
+    <string name="sheet_activate_now">Activate &amp; Save Sub</string>
+    <string name="sheet_dial_ussd">Dial Carrier USSD</string>
+    <string name="sheet_phone_error">Enter a valid 10–14 digit phone number.</string>
+
+    <!-- Top Up Credit Dialog -->
+    <string name="dialog_topup_title">Update Prepaid Allowance</string>
+    <string name="dialog_topup_amount_label">Amount to Add (₦)</string>
+    <string name="dialog_topup_budget_label">Monthly Budget Target (₦)</string>
+    <string name="dialog_topup_confirm">Update Allowance</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Custom Plan Dialog -->
+    <string name="dialog_custom_plan_title">Add Custom Data Plan</string>
+    <string name="dialog_plan_name_label">Plan Name</string>
+    <string name="dialog_plan_data_label">Data Volume (MB, e.g. 1024 = 1GB)</string>
+    <string name="dialog_plan_days_label">Validity (Days)</string>
+    <string name="dialog_plan_price_label">Price (₦)</string>
+    <string name="dialog_save">Save</string>
+
+    <!-- Beneficiaries Screen -->
+    <string name="numbers_title">Saved Numbers</string>
+    <string name="numbers_add_cta">Add Number</string>
+    <string name="numbers_empty_title">No saved numbers yet</string>
+    <string name="numbers_empty_body">Store your personal SIMs, MiFi routers, and family numbers for fast data subscriptions.</string>
+    <string name="numbers_subscribe_btn">Buy Data</string>
+    <string name="numbers_delete_desc">Delete saved number</string>
+    <string name="numbers_favorite_desc">Toggle favorite</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Subscription History</string>
+    <string name="history_total_data">Data Subscribed</string>
+    <string name="history_total_spent">Total Value</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_subs">Data Subs</string>
+    <string name="history_filter_topups">Allowance Logs</string>
+    <string name="history_empty_title">No transactions recorded</string>
+    <string name="history_empty_body">Your data subscription receipts and allowance updates will appear here.</string>
+
+    <!-- Receipt Sheet -->
+    <string name="receipt_title">Subscription Receipt</string>
+    <string name="receipt_reference">Reference</string>
+    <string name="receipt_carrier">Network</string>
+    <string name="receipt_plan">Bundle</string>
+    <string name="receipt_recipient">Recipient</string>
+    <string name="receipt_amount">Amount</string>
+    <string name="receipt_status">Status</string>
+    <string name="receipt_date">Date</string>
+    <string name="receipt_share_cta">Share Receipt</string>
+    <string name="receipt_done_cta">Done</string>
+
+    <!-- Active Subscription Actions -->
+    <string name="sub_log_usage">+250MB Used</string>
+    <string name="sub_renew_cta">Renew</string>
+    <string name="sub_auto_renew_on">Auto-Renew On</string>
+    <string name="sub_auto_renew_off">Auto-Renew Off</string>
+    <string name="sub_delete_desc">Remove subscription</string>
+    <string name="hero_banner_desc">Abstract emerald fiber-optic data background</string>
+</resources>
